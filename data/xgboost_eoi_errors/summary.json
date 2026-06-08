@@ -1,0 +1,38 @@
+{
+  "error_counts": {
+    "by_split": {
+      "val": {
+        "false_negative": 235,
+        "false_positive": 62
+      }
+    },
+    "total_false_negative": 235,
+    "total_false_positive": 62
+  },
+  "metrics_by_split": {
+    "val": {
+      "accuracy": 0.9416502946954813,
+      "auroc": 0.9310453537615171,
+      "balanced_accuracy": 0.7474625045814629,
+      "confusion_matrix": {
+        "fn": 235,
+        "fp": 62,
+        "tn": 4550,
+        "tp": 243
+      },
+      "f1": 0.6206896551724138,
+      "n_samples": 5090,
+      "prauc": 0.7323554433346239,
+      "prob_spike_max": 0.9929221868515015,
+      "prob_spike_min": 0.00015865708701312542,
+      "sensitivity": 0.5083682008368201,
+      "specificity": 0.9865568083261058
+    }
+  },
+  "outputs": {
+    "errors_metadata_csv": "data/xgboost_eoi_errors/errors_metadata.csv",
+    "false_negatives_h5": "data/xgboost_eoi_errors/false_negatives.h5",
+    "false_positives_h5": "data/xgboost_eoi_errors/false_positives.h5",
+    "metadata_json": "data/xgboost_eoi_errors/metadata.json"
+  }
+}

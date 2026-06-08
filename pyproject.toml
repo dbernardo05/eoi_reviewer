@@ -1,0 +1,14 @@
+[project]
+name = "eoi-reviewer"
+version = "0.1.0"
+description = "Dash dashboard and scripts for reviewing EOI model errors."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "dash>=4.2.0",
+    "h5py>=3.16.0",
+    "numpy>=2.4.6",
+    "scikit-learn>=1.9.0",
+    "xgboost>=3.2.0",
+]
+
